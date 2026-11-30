@@ -12,9 +12,9 @@ print(list_orders)'''
 """list_orders=[(item.strip(),int(qty))  for i in filtered_orders2 for item,qty in i.split("|")]
 print(list_orders)"""
 list_orders=[(i.split("|")[0].strip(),int(i.split("|")[1].strip())) for i in filtered_orders2]
-print(list_orders)
+#print(list_orders)
 check_list=tuple(i for i,j in list_orders)
-print(check_list)
+#print(check_list)
 if check_list.count("pen")==0:
     list_orders.append(("pen",0))
 else:
@@ -22,10 +22,14 @@ else:
 #print(list_orders)
 #print(pen_index)
 unique_set={i for i in check_list if i.isalpha()}
-print(unique_set)
+#print(unique_set)
 unique_set.discard("pencil")
-print(unique_set)
+#print(unique_set)
 my_dict={key:[int(j) for i,j in list_orders if int(j)>=min_qty and key==i]
     for key in sorted(unique_set)
 }
-print(my_dict)
+#print(my_dict)
+my_dict.setdefault("sample",[2])
+#print(my_dict)
+my_dict.pop("sample")
+#print(my_dict)
