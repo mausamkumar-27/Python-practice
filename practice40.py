@@ -13,4 +13,10 @@ print(list_orders)'''
 print(list_orders)"""
 list_orders=[(i.split("|")[0].strip(),int(i.split("|")[1].strip())) for i in filtered_orders2]
 print(list_orders)
-
+check_list=tuple(i for i,j in list_orders)
+print(check_list)
+if check_list.count("pentloon")==0:
+    list_orders.append(("pentloon",0))
+else:
+    pen_index=check_list.index("pentloon")
+print(list_orders)
