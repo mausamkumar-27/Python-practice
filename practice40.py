@@ -40,5 +40,5 @@ def recursive_sum_squares(nums):
         return 0
     else:
         return nums[0]**2 +recursive_sum_squares( nums[1:])
-b=recursive_sum_squares([i for i in my_dict.values()])
+b=[recursive_sum_squares(i) for i in my_dict.values()]
 print(b)
