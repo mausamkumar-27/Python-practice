@@ -3,9 +3,12 @@ min_qty = 3
 filtered_orders=[i.strip() for i in raw_orders if "|" in i and i.strip().lower().endswith("units")]
 #print(filtered_orders)
 filtered_orders2=[i.strip().lower().replace("units","") for i in filtered_orders]
-print(filtered_orders2)
-list_orders=[]
+#print(filtered_orders2)
+'''list_orders=[]
 for i in filtered_orders2:
     item,qty=i.split("|")
     list_orders.append([item.strip(),int(qty)])
+print(list_orders)'''
+list_orders=[(item.strip(),int(qty)) for item,qty in i.split("|") for i in filtered_orders2]
 print(list_orders)
+
