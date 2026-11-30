@@ -18,5 +18,5 @@ print(check_list)
 if check_list.count("pen")==0:
     list_orders.append(("pen",0))
 else:
-    pen_index=check_list.index("pentloon")
+    pen_index=check_list.index("pen")
 print(list_orders)
