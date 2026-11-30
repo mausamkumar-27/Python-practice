@@ -47,3 +47,5 @@ tup=tuple(zip(sorted(unique_set),square_list))
 #print(tup)
 total=reduce(lambda x,y:x+int(y[1]),tup,0)
 print("Total Sum:",total)
+final_list=[(i.strip().upper(),int(j)) for i,j in tup]
+print(final_list)
