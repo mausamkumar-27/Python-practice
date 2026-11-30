@@ -33,3 +33,12 @@ my_dict.setdefault("sample",[2])
 #print(my_dict)
 my_dict.pop("sample")
 #print(my_dict)
+def recursive_sum_squares(nums):
+    if len(nums)==1:
+        return nums[0]**2
+    elif len(nums)==0:
+        return 0
+    else:
+        return nums[0]**2 + nums[1:]
+b=recursive_sum_squares([i for i in my_dict.values()])
+print(b)
