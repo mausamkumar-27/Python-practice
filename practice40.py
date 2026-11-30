@@ -9,6 +9,6 @@ for i in filtered_orders2:
     item,qty=i.split("|")
     list_orders.append([item.strip(),int(qty)])
 print(list_orders)'''
-list_orders=[(item.strip(),int(qty)) for item,qty in i.split("|") for i in filtered_orders2]
+list_orders=[(item.strip(),int(qty))  for i in filtered_orders2 for item,qty in i.split("|")]
 print(list_orders)
 
