@@ -25,3 +25,7 @@ unique_set={i for i in check_list if i.isalpha()}
 print(unique_set)
 unique_set.discard("pencil")
 print(unique_set)
+my_dict={key:[int(j) for i,j in list_orders if int(j)>=min_qty and key==i]
+    for key in sorted(unique_set)
+}
+print(my_dict)
