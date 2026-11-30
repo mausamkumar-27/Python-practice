@@ -1,3 +1,4 @@
+from functools import reduce
 raw_orders = [" Pen | 3 units ", "bad_entry", "PEN| 4 UNITS", " Book | 2 units ", "book: 5 units", "Pencil | 10 units", " pen | 1 units "]
 min_qty = 3
 filtered_orders=[i.strip() for i in raw_orders if "|" in i and i.strip().lower().endswith("units")]
@@ -41,6 +42,8 @@ def recursive_sum_squares(nums):
     else:
         return nums[0]**2 +recursive_sum_squares( nums[1:])
 square_list=[recursive_sum_squares(i) for i in my_dict.values()]
-print(square_list)
+#print(square_list)
 tup=tuple(zip(sorted(unique_set),square_list))
-print(tup)
+#print(tup)
+total=reduce(lambda x,y:x+int(y[1]),tup,0)
+print("Total Sum:",total)
