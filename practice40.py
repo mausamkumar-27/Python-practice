@@ -15,8 +15,8 @@ list_orders=[(i.split("|")[0].strip(),int(i.split("|")[1].strip())) for i in fil
 print(list_orders)
 check_list=tuple(i for i,j in list_orders)
 print(check_list)
-'''if check_list.count("pen")==0:
+if check_list.count("pen")==0:
     list_orders.append(("pen",0))
 else:
     pen_index=check_list.index("pentloon")
-print(list_orders)'''
+print(list_orders)
