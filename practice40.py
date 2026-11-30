@@ -23,3 +23,5 @@ else:
 #print(pen_index)
 unique_set={i for i in check_list if i.isalpha()}
 print(unique_set)
+unique_set.discard("pencil")
+print(unique_set)
