@@ -19,5 +19,7 @@ if check_list.count("pen")==0:
     list_orders.append(("pen",0))
 else:
     pen_index=check_list.index("pen")
-print(list_orders)
-print(pen_index)
+#print(list_orders)
+#print(pen_index)
+unique_set={i for i in check_list if i.isalpha()}
+print(unique_set)
