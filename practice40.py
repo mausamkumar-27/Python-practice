@@ -42,3 +42,5 @@ def recursive_sum_squares(nums):
         return nums[0]**2 +recursive_sum_squares( nums[1:])
 square_list=[recursive_sum_squares(i) for i in my_dict.values()]
 print(square_list)
+tup=tuple(zip(sorted(unique_set),square_list))
+print(tup)
