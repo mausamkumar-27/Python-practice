@@ -20,3 +20,4 @@ if check_list.count("pen")==0:
 else:
     pen_index=check_list.index("pen")
 print(list_orders)
+print(pen_index)
