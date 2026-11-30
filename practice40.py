@@ -7,5 +7,5 @@ print(filtered_orders2)
 list_orders=[]
 for i in filtered_orders2:
     item,qty=i.split("|")
-    list_orders.append((item.strip(),int(qty)))
+    list_orders.append([item.strip(),int(qty)])
 print(list_orders)
