@@ -18,3 +18,4 @@ for item in filtered_entries2:
     subject = subject.strip()
     raw_xp = rest[0].strip() if rest else "0"
     tup_list.append((subject, int(raw_xp)))
+print(tup_list)
