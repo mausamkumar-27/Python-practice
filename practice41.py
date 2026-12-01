@@ -9,3 +9,5 @@ has_python=any("python" in i for i in filtered_entries2)
 if not has_python:
     filtered_entries2.append("python @ 0")
 #print(filtered_entries2)
+tup_list=[(i.split("@")[0].strip(),int(i.split("@")[1].strip()))  for i in filtered_entries2]
+print(tup_list)
