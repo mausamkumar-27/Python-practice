@@ -1,0 +1,5 @@
+raw_entries = [" Python @ 6 xp ", "invalid", "PYTHON@ 4 XP", " sql @ 2 xp ", "sql# 9 xp", "Java @ 8 xp", " python @ 1 xp "]
+passing_score = 4
+bonus_map = {"python": [6, 4, 5]}
+filtered_entries=[i.strip() for i in raw_entries if "@" in i and i.lower().strip().endswith("xp")]
+print(filtered_entries)
