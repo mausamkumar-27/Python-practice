@@ -23,7 +23,9 @@ if subjects.count("python")==0:
     tup_list.append(("python",0))
 else:
     first_python_index=subjects.index("python")
-print(tup_list)
+#print(tup_list)
 #print(first_python_index)
 unique_set={i for i in subjects if i.isalpha()}
+#print(unique_set)
+unique_set.discard("java")
 print(unique_set)
