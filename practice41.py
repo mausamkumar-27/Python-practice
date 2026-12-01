@@ -19,3 +19,10 @@ for i in filtered_entries2:
     raw_xp = rest[0].strip() if rest else "0"
     tup_list.append((subject, int(raw_xp)))
 print(tup_list)
+subjects=[i.strip() for i,j in tup_list]
+if subjects.count("python")==0:
+    tup_list.append(("python",0))
+else:
+    first_python_index=subjects.index("python")
+print(tup_list)
+print(first_python_index)
