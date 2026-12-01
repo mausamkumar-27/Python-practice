@@ -4,4 +4,8 @@ bonus_map = {"python": [6, 4, 5]}
 filtered_entries=[i.strip() for i in raw_entries if "@" in i and i.lower().strip().endswith("xp")]
 #print(filtered_entries)
 filtered_entries2=[i.lower().strip().rstrip("xp") for i in filtered_entries]
-print(filtered_entries2)
+#print(filtered_entries2)
+has_python=any("python" in i for i in filtered_entries2)
+if not has_python:
+    filtered_entries2.append("python @ 0")
+#print(filtered_entries2)
