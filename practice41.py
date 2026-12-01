@@ -28,4 +28,8 @@ else:
 unique_set={i for i in subjects if i.isalpha()}
 #print(unique_set)
 unique_set.discard("java")
-print(unique_set)
+#print(unique_set)
+my_dict={
+    key:[int(j) for i,j in tup_list if key==i] for key in unique_set
+}
+print(my_dict)
