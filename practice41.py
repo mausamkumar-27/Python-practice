@@ -30,6 +30,6 @@ unique_set={i for i in subjects if i.isalpha()}
 unique_set.discard("java")
 #print(unique_set)
 my_dict={
-    key:[int(j) for i,j in tup_list if key==i and int(j)>=passing_score] for key in sorted(unique_set) if any()
+    key:[int(j) for i,j in tup_list if key==i and int(j)>=passing_score] for key in sorted(unique_set) if any(sub==key and score>=passing_score for sub,score in tup_list)
 }
 print(my_dict)
