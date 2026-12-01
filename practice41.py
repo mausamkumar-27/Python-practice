@@ -9,5 +9,12 @@ has_python=any("python" in i for i in filtered_entries2)
 if not has_python:
     filtered_entries2.append("python @ 0")
 #print(filtered_entries2)
-tup_list=[(i.split("@")[0].strip(),int(i.split("@")[1].strip()))  for i in filtered_entries2]
-print(tup_list)
+##print(tup_list)
+tup_list = []
+
+for item in filtered_entries2:
+    parts = item.split("@")
+    subject, *rest = parts
+    subject = subject.strip()
+    raw_xp = rest[0].strip() if rest else "0"
+    tup_list.append((subject, int(raw_xp)))
