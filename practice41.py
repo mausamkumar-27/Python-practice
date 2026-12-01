@@ -35,3 +35,5 @@ my_dict={
 print(my_dict)
 status_map={key:("PASS" if max([int(j) for i,j in tup_list if key==i])>=passing_score else "RETRY") for key in sorted(unique_set)}
 print(status_map)
+default_bonus_map={**bonus_map}
+print(default_bonus_map)
