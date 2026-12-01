@@ -12,8 +12,8 @@ if not has_python:
 ##print(tup_list)
 tup_list = []
 
-for item in filtered_entries2:
-    parts = item.split("@")
+for i in filtered_entries2:
+    parts = i.split("@")
     subject, *rest = parts
     subject = subject.strip()
     raw_xp = rest[0].strip() if rest else "0"
