@@ -11,18 +11,19 @@ if not has_python:
 #print(filtered_entries2)
 ##print(tup_list)
 tup_list = []
-
 for i in filtered_entries2:
     parts = i.split("@")
     subject, *rest = parts
     subject = subject.strip()
     raw_xp = rest[0].strip() if rest else "0"
     tup_list.append((subject, int(raw_xp)))
-print(tup_list)
+#print(tup_list)
 subjects=[i.strip() for i,j in tup_list]
 if subjects.count("python")==0:
     tup_list.append(("python",0))
 else:
     first_python_index=subjects.index("python")
 print(tup_list)
-print(first_python_index)
+#print(first_python_index)
+unique_set={i for i in subjects if i.isalpha()}
+print(unique_set)
