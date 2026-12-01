@@ -37,4 +37,7 @@ status_map={key:("PASS" if max([int(j) for i,j in tup_list if key==i])>=passing_
 #print(status_map)
 default_bonus_map={**my_dict,**bonus_map}
 #print(default_bonus_map)
-
+default_bonus_map.setdefault("extra",[10])
+print(default_bonus_map)
+default_bonus_map.pop("extra")
+print(default_bonus_map)
