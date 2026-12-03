@@ -15,7 +15,7 @@ print(f"{o.name} works in {o.language} and earns {o.salary}.")'''
 o=Employee()
 o.name1()
 o.info('''
-class calculator:
+'''class calculator:
     last="mausam"
     
     def add(self,a,b):
@@ -31,7 +31,16 @@ p=calculator()
 p.add(10,5)
 p.difference(20,2)
 p.multiply(7,5)
-print(f"{p.last}")
+print(f"{p.last}")'''
+class student:
+    def set_name(self,name):
+        self.name=name
+    def greet(self):
+        print(f"Hello,My name is {self.name}.")
+s1=student("Mausam Kumar")
+s2=student("Rahul Bera")
+s1.greet()
+s2.greet()
 
         
         
