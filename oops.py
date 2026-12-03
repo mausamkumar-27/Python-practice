@@ -16,6 +16,8 @@ o=Employee()
 o.name1()
 o.info('''
 class calculator:
+    last="mausam"
+    print(f"{p.last}")
     def add(self,a,b):
         result=a+b
         print(f"Sum:{result}")
@@ -29,5 +31,6 @@ p=calculator()
 p.add(10,5)
 p.difference(20,2)
 p.multiply(7,5)
+p.last()
         
         
