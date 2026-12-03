@@ -37,8 +37,10 @@ class student:
         self.name=name
     def greet(self):
         print(f"Hello,My name is {self.name}.")
-s1=student("Mausam Kumar")
-s2=student("Rahul Bera")
+s1=student()
+s2=student()
+s1.set_name("Mausam Kumar")
+s2.set_name("Rahul Bera")
 s1.greet()
 s2.greet()
 
