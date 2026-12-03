@@ -31,6 +31,6 @@ p=calculator()
 p.add(10,5)
 p.difference(20,2)
 p.multiply(7,5)
-p.last()
+
         
         
