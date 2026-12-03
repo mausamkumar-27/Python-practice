@@ -9,9 +9,9 @@ class Employee:
     language="Python"
     salary="120000"
     def name1(self):
-        print(f"{o.name}")
+        print(f"{self.name}")
     def info(self):
-        print(f"Work in {o.language} and Salary is {o.salary}")
+        print(f"Work in {self.language} and Salary is {self.salary}")
 o=Employee()
 o.name1()
 o.info()
