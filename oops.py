@@ -10,3 +10,4 @@ class Employee:
     def info(self):
         print(f"Work in {o.language} and Salary is {o.salary}")
 o=Employee()
+o.info()
