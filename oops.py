@@ -116,7 +116,7 @@ print(a1.balance)
 a1.mac=20000
 print(a1.mac)'''
 
-class Employee:
+'''class Employee:
     def __init__(self,name,id):
         self.name=name
         self.id=id
@@ -130,4 +130,18 @@ class Programmer(Employee):
         print(f"{self.name} codes in {self.language}")
 p1=Programmer("Mausam",101,"Python")
 p1.show_details()
-p1.show_language()
+p1.show_language()'''
+
+class Vehicle:
+    def __init__(self,brand,speed):
+        self.brand=brand
+        self.speed=speed
+    def show_info(self):
+        print(f"Brand:{self.brand}, Speed:{self.speed}")
+class ElectricCar(Vehicle):
+    def __init__(self,brand,speed,battery_range):
+        super().__init__(brand,speed)
+        self.battery_range=battery_range
+    def show_info(self):
+        super().show_info()
+        print(f"Battery Range:{self.battery_range}")
