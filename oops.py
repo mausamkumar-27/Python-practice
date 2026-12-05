@@ -65,7 +65,7 @@ class product:
     def __init__(self,name,price,quantity):
         self.name=name
         self.price=price
-        self.quantity
+        self.quantity=quantity
     def total_cost(self):
         print(f"Total Cost:{self.price*self.quantity}")
 p1=product("Pen",20,10)
