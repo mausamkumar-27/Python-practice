@@ -44,14 +44,23 @@ s2.set_name("Rahul Bera")
 s1.greet()
 s2.greet()'''
 
-class student:
+'''class student:
     def __init__(self,name="ANONYMOUS",branch="CSE"):
         self.name=name
         self.branch=branch
 s1=student("Mausam")
 print(s1.name,s1.branch)
 s2=student()
-print(s2.name,s2.branch)
+print(s2.name,s2.branch)'''
+
+class course:
+    def __init__(self,title,duration):
+        self.title=title
+        self.duration=duration
+    def details(self):
+        print(f"Title:{c1.title} & Duration:{c1.duration}")
+c1=course("Java","4 Months")
+details()
 
         
         
