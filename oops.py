@@ -53,14 +53,21 @@ print(s1.name,s1.branch)
 s2=student()
 print(s2.name,s2.branch)'''
 
-class course:
+'''class course:
     def __init__(self,title,duration):
         self.title=title
         self.duration=duration
     def details(self):
         print(f"Title:{c1.title} & Duration:{c1.duration}")
 c1=course("Java","4 Months")
-c1.details()
+c1.details()'''
+class product:
+    def __init__(self,name,price,quantity):
+        self.name=name
+        self.price=price
+        self.quantity
+    def total_cost(self):
+        print(f())
 
         
         
