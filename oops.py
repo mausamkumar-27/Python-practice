@@ -99,10 +99,10 @@ class BankAccount:
         self.holder_name=holder_name
         self._balance=balance
     @property
-    def balance(self):
+    def mac(self):
         return self._balance
-    @balance.setter
-    def balance(self,new_balance):
+    @mac.setter
+    def mac(self,new_balance):
         if new_balance<0:
             print("Error")
         else:
@@ -113,5 +113,5 @@ a1=BankAccount("Mausam",-50000)
 print(p)'''
 '''a1.balance=-5999
 print(a1.balance)'''
-a1.balance=20000
-print(a1.balance)
+a1.mac=20000
+print(a1.mac)
