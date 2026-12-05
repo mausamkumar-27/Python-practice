@@ -128,4 +128,6 @@ class Programmer(Employee):
         self.language=language
     def show_language(self):
         print(f"{self.name} codes in {self.language}")
-p1=Programmer()
+p1=Programmer("Mausam",101,"Python")
+p1.show_details()
+#p1.show_language()
