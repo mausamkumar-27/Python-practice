@@ -109,5 +109,7 @@ class BankAccount:
             self._balance=new_balance
             print("Confirmation")
 a1=BankAccount("Mausam",50000)
-p=a1.balance
-print(p)
+'''p=a1.balance
+print(p)'''
+a1.balance=-5999
+print(a1.balance)
