@@ -94,7 +94,7 @@ print(p1.age)
 p1.age=30
 print(p1.age)'''
 
-class BankAccount:
+'''class BankAccount:
     def __init__(self,holder_name,balance):
         self.holder_name=holder_name
         self._balance=balance
@@ -109,9 +109,23 @@ class BankAccount:
             self._balance=new_balance
             print("Confirmation")
 a1=BankAccount("Mausam",-50000)
-'''p=a1.balance
-print(p)'''
-'''a1.balance=-5999
-print(a1.balance)'''
+p=a1.balance
+print(p)
+a1.balance=-5999
+print(a1.balance)
 a1.mac=20000
-print(a1.mac)
+print(a1.mac)'''
+
+class Employee:
+    def __init__(self,name,id):
+        self.name=name
+        self.id=id
+    def show_details(self):
+        print(f"Employee Name:{self.name},ID:{self.id}")
+class Programmer(Employee):
+    def __init__(self,name,id,language):
+        super().__init__(name,id)
+        self.language=language
+    def show_language(self):
+        print(f"{self.name} codes in {self.language}")
+p1=Programmer()
