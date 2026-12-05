@@ -145,3 +145,5 @@ class ElectricCar(Vehicle):
     def show_info(self):
         super().show_info()
         print(f"Battery Range:{self.battery_range}")
+e=ElectricCar("Tata Nexon",250,"500 km")
+e.show_info()
