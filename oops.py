@@ -60,7 +60,7 @@ class course:
     def details(self):
         print(f"Title:{c1.title} & Duration:{c1.duration}")
 c1=course("Java","4 Months")
-details()
+c1.details()
 
         
         
