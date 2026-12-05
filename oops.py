@@ -73,7 +73,7 @@ p2=product("Notebook",50,10)
 p1.total_cost()
 p2.total_cost()'''
 
-class person:
+'''class person:
     def __init__(self,name,age):
         self.name=name
         self._age=age
@@ -92,4 +92,23 @@ print(p1.age)
 p1.age=-5
 print(p1.age)
 p1.age=30
-print(p1.age)
+print(p1.age)'''
+
+class BankAccount:
+    def __init__(self,holder_name,balance):
+        self.holder_name=holder_name
+        self._balance=balance
+    @property
+    def balance(self):
+        return self._balance
+    @balance.setter
+    def balance(self,new_balance):
+        if new_balance<0:
+            print("Error")
+        else:
+            self._balance=new_balance
+            print("Confirmation")
+a1=BankAccount("Mausam",50000)
+print(a1.balance)
+a1.balance=-2000
+print(a1.balance)
