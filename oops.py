@@ -61,7 +61,7 @@ print(s2.name,s2.branch)'''
         print(f"Title:{c1.title} & Duration:{c1.duration}")
 c1=course("Java","4 Months")
 c1.details()'''
-class product:
+'''class product:
     def __init__(self,name,price,quantity):
         self.name=name
         self.price=price
@@ -71,5 +71,16 @@ class product:
 p1=product("Pen",20,10)
 p2=product("Notebook",50,10)
 p1.total_cost()
-p2.total_cost()
-        
+p2.total_cost()'''
+
+class person:
+    def __init__(self,name,age):
+        self.name=name
+        self._age=age
+    @property
+    def age(self):
+        return self._age
+    @ age.setter
+    def age(self,new_age):
+        if new_age<0:
+            print("Error:")
