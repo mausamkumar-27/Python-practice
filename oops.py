@@ -83,4 +83,9 @@ class person:
     @ age.setter
     def age(self,new_age):
         if new_age<0:
-            print("Error:")
+            print("Error:Age cant be negative!")
+        else:
+            self._age=new_age
+            print("Age updated successfully")
+p1=person("Mausam",19)
+print(p1.age)
