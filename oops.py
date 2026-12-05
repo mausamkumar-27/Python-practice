@@ -32,7 +32,7 @@ p.add(10,5)
 p.difference(20,2)
 p.multiply(7,5)
 print(f"{p.last}")'''
-class student:
+'''class student:
     def set_name(self,name):
         self.name=name
     def greet(self):
@@ -42,7 +42,16 @@ s2=student()
 s1.set_name("Mausam Kumar")
 s2.set_name("Rahul Bera")
 s1.greet()
-s2.greet()
+s2.greet()'''
+
+class student:
+    def __init__(self,name="ANONYMOUS",branch="CSE"):
+        self.name=name
+        self.branch=branch
+s1=student("Mausam")
+print(s1.name,s1.branch)
+s2=student()
+print(s2.name,s2.branch)
 
         
         
