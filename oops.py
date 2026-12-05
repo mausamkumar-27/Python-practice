@@ -88,7 +88,7 @@ class person:
             self._age=new_age
             print("Age updated successfully")
 p1=person("Mausam",19)
-'''print(p1.age)'''
+print(p1.age)
 p1.age=-5
 print(p1.age)
 p1.age=30
