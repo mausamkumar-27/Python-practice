@@ -111,5 +111,7 @@ class BankAccount:
 a1=BankAccount("Mausam",50000)
 '''p=a1.balance
 print(p)'''
-a1.balance=-5999
+'''a1.balance=-5999
+print(a1.balance)'''
+a1.balance=20000
 print(a1.balance)
