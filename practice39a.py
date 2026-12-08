@@ -1,4 +1,4 @@
-class CollegeStudent:
+'''class CollegeStudent:
     college_name="LPU"
     def __init__(self,name):
         self.name=name
@@ -9,4 +9,15 @@ s1=CollegeStudent("Mausam Kumar")
 #s2=CollegeStudent("Rahul Kumar")
 print(s1.college_name)
 CollegeStudent.change_college("IIT Bombay")
-print(s1.college_name)
+print(s1.college_name)'''
+
+class Bank:
+    interest_rate=4.0
+    def __init__(self,customer_name):
+        self.customer_name=customer_name
+    @classmethod
+    def update_interest_rate(cls,new_rate):
+        cls.interest_rate=new_rate
+c1=Bank("Mausam Kumar")
+c2=Bank("Rahul Kumar")
+print(c1.interest_rate,c2.interest_rate)
