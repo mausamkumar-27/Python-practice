@@ -55,3 +55,5 @@ print(Employee.company_name)
 Employee.company_name="Global Tech"
 print(e1.company_name)
 print(e2.company_name)
+e1.company_name="Custom Corp"
+print(e1.company_name,e2.company_name,Employee.company_name)
