@@ -24,7 +24,7 @@ print(c1.interest_rate,c2.interest_rate)
 Bank.update_interest_rate(6.5)
 print(c1.interest_rate,c2.interest_rate)'''
 
-class StudentHelper:
+'''class StudentHelper:
     @staticmethod
     def calculate_percentage(total_marks,max_marks):
         return (total_marks/max_marks)*100
@@ -36,4 +36,17 @@ class StudentHelper:
 a=StudentHelper.calculate_percentage(410,500)
 b=StudentHelper.is_eligible(8.2)
 c=StudentHelper.is_eligible(6.2)
-print(a,b,c)
+print(a,b,c)'''
+
+class Employee:
+    company_name="Tech Solution"
+    raised_percentage=1.05
+    def __init__(self,name,salary):
+        self.name=name
+        self.salary=salary
+    def show_details(self):
+        print(f"Name:{self.name},Salary:₹{self.salary},Company:{Employee.company_name}")
+e1=Employee("Mausam Kumar",50000)
+e2=Employee("Rahul Kumar",60000)
+print(e1.name)
+print(e2.name)
