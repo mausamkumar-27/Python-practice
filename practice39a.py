@@ -21,3 +21,5 @@ class Bank:
 c1=Bank("Mausam Kumar")
 c2=Bank("Rahul Kumar")
 print(c1.interest_rate,c2.interest_rate)
+Bank.update_interest_rate(6.5)
+print(c1.interest_rate,c2.interest_rate)
