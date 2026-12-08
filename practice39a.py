@@ -50,3 +50,8 @@ e1=Employee("Mausam Kumar",50000)
 e2=Employee("Rahul Kumar",60000)
 print(e1.name)
 print(e2.name)
+print(e1.company_name)
+print(Employee.company_name)
+Employee.company_name="Global Tech"
+print(e1.company_name)
+print(e2.company_name)
