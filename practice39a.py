@@ -38,7 +38,7 @@ b=StudentHelper.is_eligible(8.2)
 c=StudentHelper.is_eligible(6.2)
 print(a,b,c)'''
 
-class Employee:
+'''class Employee:
     company_name="Tech Solution"
     raised_percentage=1.05
     def __init__(self,name,salary):
@@ -56,4 +56,19 @@ Employee.company_name="Global Tech"
 print(e1.company_name)
 print(e2.company_name)
 e1.company_name="Custom Corp"
-print(e1.company_name,e2.company_name,Employee.company_name)
+print(e1.company_name,e2.company_name,Employee.company_name)'''
+
+class Person:
+
+  def __init__(self, name, age):
+    self.name = name
+    self.age = age
+
+  def greet(self):
+    print("Hello!")
+
+
+p = Person("Mausam", 20)
+
+# Using dir() to see all attributes and methods available to object 'p'
+print(dir(p))
