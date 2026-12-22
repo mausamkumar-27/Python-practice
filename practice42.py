@@ -17,3 +17,8 @@ class Student(User):
         print("Enroll")
     def review(self):
         print("Review")
+s1=Student()
+s1.enroll()
+s1.review()
+s1.login()
+s1.register()
