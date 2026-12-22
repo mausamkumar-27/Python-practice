@@ -13,14 +13,37 @@ class Atm:
         5.Enter 5 to exit
 """)
         if user_input=="1":
-            print("Create PIN")
+            self.create_pin()
         elif user_input=="2":
-            print("Deposit")
+            self.deposit()
         elif user_input=="3":
             print("Withdraw")
         elif user_input=="4":
             print("Balance")
         else:
             print("Bye")
+    def create_pin(self):
+        self.pin=input("Enter your PIN")
+        print("Pin set successfully")
+    def deposit(self):
+        temp=input("Enter your pin")
+        if temp==self.pin:
+            amount=int(input("Enter the amount"))
+            self.balance=self.balance+amount
+            print("Deposit successful")
+        else:
+            print("Invalid pin")
+        def withdraw(self):
+            if temp==self.pin:
+                amount=int(input("Enter the amount"))
+                if amount < self.balance:
+                    self.balance=self.balance-amount
+                    print("Operation successfull")
+                else:
+                    print("Insufficient funds")
+            else:
+                print("Invalid pin")
+        
+
 sbi=Atm()
         
