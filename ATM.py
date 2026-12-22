@@ -17,7 +17,7 @@ class Atm:
         elif user_input=="2":
             self.deposit()
         elif user_input=="3":
-            print("Withdraw")
+            self.withdraw()
         elif user_input=="4":
             print("Balance")
         else:
