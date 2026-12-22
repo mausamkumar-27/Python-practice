@@ -4,10 +4,10 @@ class Fraction:
         self.den=d
     def __str__(self):
         return f"{self.num}/{self.den}"
-    # def __add__(self, other):
-    #     temp_num=self.num*other.den+other.num*self.den
-    #     temp_den=self.den*other.den
-    #     return Fraction(temp_num,temp_den)
+    def __add__(self, other):
+        temp_num=self.num*other.den+other.num*self.den
+        temp_den=self.den*other.den
+        return Fraction(temp_num,temp_den)
 a=Fraction(5,6)
 b=Fraction(1,3)
 c=a+b
