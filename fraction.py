@@ -12,3 +12,4 @@ a=Fraction(5,6)
 b=Fraction(1,3)
 c=a+b
 print(c)
+print(a)
