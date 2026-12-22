@@ -1,7 +1,7 @@
 class Atm:
     def __init__(self):
-        self.pin=""
-        self.balance=0
+        self.__pin=""
+        self.__balance=0
         self.menu()
     def menu(self):
         while True:
@@ -24,21 +24,21 @@ class Atm:
             else:
                 print("Bye")
         def create_pin(self):
-            self.pin=input("Enter your PIN").strip()
+            self.__pin=input("Enter your PIN").strip()
             print("Pin set successfully")
         def deposit(self):
             temp=input("Enter your pin").strip()
-            if temp==self.pin:
+            if temp==self.__pin:
                 amount=int(input("Enter the amount"))
-                self.balance=self.balance+amount
+                self.__balance=self.__balance+amount
                 print("Deposit successful")
             else:
                 print("Invalid pin")
         def withdraw(self):
-            if temp==self.pin:
+            if temp==self.__pin:
                 amount=int(input("Enter the amount"))
-                if amount < self.balance:
-                    self.balance=self.balance-amount
+                if amount < self.__balance:
+                    self.__balance=self.__balance-amount
                     print("Operation successfull")
                 else:
                     print("Insufficient funds")
@@ -46,8 +46,8 @@ class Atm:
                 print("Invalid pin")
         def check_balance(self):
             temp=input("Enter your pin").strip()
-            if temp==self.pin:
-                print(self.balance)
+            if temp==self.__pin:
+                print(self.__balance)
             else:
                 print("Invalid pin")
 
