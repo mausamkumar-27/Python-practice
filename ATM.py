@@ -45,7 +45,7 @@ class Atm:
             else:
                 print("Invalid pin")
         def check_balance(self):
-            temp=input("Enter your pin")
+            temp=input("Enter your pin").strip()
             if temp==self.pin:
                 print(self.balance)
             else:
