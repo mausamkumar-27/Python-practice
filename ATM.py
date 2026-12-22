@@ -19,7 +19,7 @@ class Atm:
         elif user_input=="3":
             self.withdraw()
         elif user_input=="4":
-            print("Balance")
+            self.check_balance()
         else:
             print("Bye")
     def create_pin(self):
