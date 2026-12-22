@@ -33,22 +33,22 @@ class Atm:
             print("Deposit successful")
         else:
             print("Invalid pin")
-        def withdraw(self):
-            if temp==self.pin:
-                amount=int(input("Enter the amount"))
-                if amount < self.balance:
-                    self.balance=self.balance-amount
-                    print("Operation successfull")
-                else:
-                    print("Insufficient funds")
+    def withdraw(self):
+        if temp==self.pin:
+            amount=int(input("Enter the amount"))
+            if amount < self.balance:
+                self.balance=self.balance-amount
+                print("Operation successfull")
             else:
-                print("Invalid pin")
-        def check_balance(self):
-            temp=input("Enter your pin")
-            if temp==self.pin:
-                print(self.balance)
-            else:
-                print("Invalid pin")
+                print("Insufficient funds")
+        else:
+            print("Invalid pin")
+    def check_balance(self):
+        temp=input("Enter your pin")
+        if temp==self.pin:
+            print(self.balance)
+        else:
+            print("Invalid pin")
 
 
 sbi=Atm()
