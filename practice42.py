@@ -1,24 +1,15 @@
-# class Customer:
-#     def __init__(self,name):
-#         self.name=name
-#     def greet(self):
-#         print(f"Hello,{self.name}")
-# cus=Customer("Mausam")
-# cus.greet()
-
-
-class User:
-    def login(self):
-        print("Login")
-    def register(self):
-        print("Register")
-class Student(User):
-    def enroll(self):
-        print("Enroll")
-    def review(self):
-        print("Review")
-s1=Student()
-s1.enroll()
-s1.review()
-s1.login()
-s1.register()
+class Employee:
+    def __init__(self,name,id):
+        self.name=name
+        self.id=id
+    def show_details(self):
+        print(f"Employee Name:{self.name},ID:{self.id}")
+class Programmer(Employee):
+    def __init__(self,name,id,language):
+        super().__init__(name,id)
+        self.language=language
+    def show_language(self):
+        print(f"{self.name} codes in {self.language}")
+p1=Programmer("Mausam",101,"Python")
+p1.show_details()
+p1.show_language()
