@@ -20,16 +20,30 @@
 # for person in staff:
 #     person.work()  # Same call, different output per object
 
-class Fraction:
-    def __init__(self, n, d):
-        self.num = n
-        self.den = d
+# class Fraction:
+#     def __init__(self, n, d):
+#         self.num = n
+#         self.den = d
 
-    def __str__(self):
-        return f"{self.num}/{self.den}"
+#     def __str__(self):
+#         return f"{self.num}/{self.den}"
 
-    def __add__(self, other):
-        return Fraction(
-            self.num * other.den + other.num * self.den,
-            self.den * other.den,
-        )
+#     def __add__(self, other):
+#         return Fraction(
+#             self.num * other.den + other.num * self.den,
+#             self.den * other.den,
+#         )
+
+class LocalRunner:
+    def run(self):
+        return "Running script locally"
+
+class CloudRunner:
+    def run(self):
+        return "Running script on AWS"
+
+def execute(runner):
+    print(runner.run())  # Sirf .run() exist hona chahiye
+
+execute(LocalRunner())
+execute(CloudRunner())
