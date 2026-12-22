@@ -34,16 +34,16 @@
 #             self.den * other.den,
 #         )
 
-class LocalRunner:
-    def run(self):
-        return "Running script locally"
+# class LocalRunner:
+#     def run(self):
+#         return "Running script locally"
 
-class CloudRunner:
-    def run(self):
-        return "Running script on AWS"
+# class CloudRunner:
+#     def run(self):
+#         return "Running script on AWS"
 
-def execute(runner):
-    print(runner.run())  # Sirf .run() exist hona chahiye
+# def execute(runner):
+#     print(runner.run())  # Sirf .run() exist hona chahiye
 
-execute(LocalRunner())
-execute(CloudRunner())
+# execute(LocalRunner())
+# execute(CloudRunner())
