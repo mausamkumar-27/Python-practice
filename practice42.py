@@ -1,15 +1,15 @@
 class Employee:
     def __init__(self,name,id):
-        self.name=name
+        self.__name=name
         self.id=id
     def show_details(self):
-        print(f"Employee Name:{self.name}      ID:{self.id}")
+        print(f"Employee Name:{self.__name}      ID:{self.id}")
 class Programmer(Employee):
     def __init__(self,name,id,language):
         super().__init__(name,id)
-        self.language=language
+        self.__language=language
     def show_language(self):
-        print(f"{self.name} codes in {self.language}")
+        print(f"{self.__name} codes in {self.language}")
 p1=Programmer("Mausam",101,"Python")
 p1.show_details()
 p1.show_language()
