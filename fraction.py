@@ -4,5 +4,7 @@ class Fraction:
         self.den=d
     def __str__(self):
         return f"{self.num}/{self.den}"
+    def __add__(self, other):
+        return 
 a=Fraction(5,6)
 print(a)
