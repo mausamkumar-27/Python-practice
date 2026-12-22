@@ -27,7 +27,7 @@ class Atm:
             self.pin=input("Enter your PIN").strip()
             print("Pin set successfully")
         def deposit(self):
-            temp=input("Enter your pin")
+            temp=input("Enter your pin").strip()
             if temp==self.pin:
                 amount=int(input("Enter the amount"))
                 self.balance=self.balance+amount
