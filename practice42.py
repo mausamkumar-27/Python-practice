@@ -4,4 +4,4 @@ class Customer:
     def greet(self):
         print(f"Hello,{self.name}")
 cus=Customer("Mausam")
-greet()
+cus.greet()
