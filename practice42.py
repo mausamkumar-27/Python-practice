@@ -1,7 +1,7 @@
 class Customer:
     def __init__(self,name):
         self.name=name
-    def greet(customer):
-        print("Hello",customer.name)
+    def greet(self):
+        print(f"Hello,{self.name}")
 cus=Customer("Mausam")
-greet(cus)
+greet()
