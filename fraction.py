@@ -3,4 +3,4 @@ class Fraction:
         self.num=n
         self.den=d
     def __str__(self):
-        return "Hello"
+        return f"{self.num}/{self.den}"
