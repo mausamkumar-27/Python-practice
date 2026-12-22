@@ -7,7 +7,7 @@ class Employee:
 class Programmer(Employee):
     def __init__(self,name,id,language):
         super().__init__(name,id)
-        self.__language=language
+        self.language=language
     def show_language(self):
         print(f"{self.name} codes in {self.language}")
 p1=Programmer("Mausam",101,"Python")
