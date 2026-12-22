@@ -43,7 +43,13 @@ class Atm:
                     print("Insufficient funds")
             else:
                 print("Invalid pin")
-        
+        def check_balance(self):
+            temp=input("Enter your pin")
+            if temp==self.pin:
+                print(self.balance)
+            else:
+                print("Invalid pin")
+
 
 sbi=Atm()
         
