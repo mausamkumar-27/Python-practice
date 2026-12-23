@@ -54,3 +54,21 @@
 
 # # 5. re.split() — Pattern ke basis par todna
 # print(re.split(r"\s+", "a   b\tc  d"))  # ['a', 'b', 'c', 'd']
+
+from abc import ABC, abstractmethod
+
+class Shape(ABC):
+    @abstractmethod
+    def area(self):
+        pass  # Child class ko ye method implement karna hi padega
+
+class Circle(Shape):
+    def __init__(self, r):
+        self.r = r
+
+    def area(self):
+        return 3.14 * self.r * self.r
+
+# s = Shape()   # TypeError! Abstract class ka object nahi ban sakta
+c = Circle(5)
+print(c.area()) # Output: 78.5
