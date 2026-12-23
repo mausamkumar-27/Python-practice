@@ -55,20 +55,46 @@
 # # 5. re.split() — Pattern ke basis par todna
 # print(re.split(r"\s+", "a   b\tc  d"))  # ['a', 'b', 'c', 'd']
 
+# from abc import ABC, abstractmethod
+
+# class Shape(ABC):
+#     @abstractmethod
+#     def area(self):
+#         pass  # Child class ko ye method implement karna hi padega
+
+# class Circle(Shape):
+#     def __init__(self, r):
+#         self.r = r
+
+#     def area(self):
+#         return 3.14 * self.r * self.r
+
+# # s = Shape()   # TypeError! Abstract class ka object nahi ban sakta
+# c = Circle(5)
+# print(c.area()) # Output: 78.5
+
 from abc import ABC, abstractmethod
 
-class Shape(ABC):
+# 1. Abstract Class (Blueprint / Contract)
+class Payment(ABC):
     @abstractmethod
-    def area(self):
-        pass  # Child class ko ye method implement karna hi padega
+    def pay(self, amount):
+        pass  # Har payment method ko apna pay() likhna hi padega
 
-class Circle(Shape):
-    def __init__(self, r):
-        self.r = r
+# 2. Child Class 1 — UPI
+class UPI(Payment):
+    def pay(self, amount):
+        print(f"Paid Rs {amount} via UPI (PIN verified).")
 
-    def area(self):
-        return 3.14 * self.r * self.r
+# 3. Child Class 2 — Card
+class CreditCard(Payment):
+    def pay(self, amount):
+        print(f"Paid Rs {amount} via Credit Card (OTP verified).")
 
-# s = Shape()   # TypeError! Abstract class ka object nahi ban sakta
-c = Circle(5)
-print(c.area()) # Output: 78.5
+# Common function — isko farq nahi padta andar UPI hai ya Card
+def checkout(payment_method, amount):
+    payment_method.pay(amount)
+
+# Usage
+checkout(UPI(), 500)
+checkout(CreditCard(), 1200)
