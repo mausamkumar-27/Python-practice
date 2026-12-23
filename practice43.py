@@ -73,28 +73,46 @@
 # c = Circle(5)
 # print(c.area()) # Output: 78.5
 
-from abc import ABC, abstractmethod
+# from abc import ABC, abstractmethod
 
-# 1. Abstract Class (Blueprint / Contract)
-class Payment(ABC):
-    @abstractmethod
-    def pay(self, amount):
-        pass  # Har payment method ko apna pay() likhna hi padega
+# # 1. Abstract Class (Blueprint / Contract)
+# class Payment(ABC):
+#     @abstractmethod
+#     def pay(self, amount):
+#         pass  # Har payment method ko apna pay() likhna hi padega
 
-# 2. Child Class 1 — UPI
-class UPI(Payment):
-    def pay(self, amount):
-        print(f"Paid Rs {amount} via UPI (PIN verified).")
+# # 2. Child Class 1 — UPI
+# class UPI(Payment):
+#     def pay(self, amount):
+#         print(f"Paid Rs {amount} via UPI (PIN verified).")
 
-# 3. Child Class 2 — Card
-class CreditCard(Payment):
-    def pay(self, amount):
-        print(f"Paid Rs {amount} via Credit Card (OTP verified).")
+# # 3. Child Class 2 — Card
+# class CreditCard(Payment):
+#     def pay(self, amount):
+#         print(f"Paid Rs {amount} via Credit Card (OTP verified).")
 
-# Common function — isko farq nahi padta andar UPI hai ya Card
-def checkout(payment_method, amount):
-    payment_method.pay(amount)
+# # Common function — isko farq nahi padta andar UPI hai ya Card
+# def checkout(payment_method, amount):
+#     payment_method.pay(amount)
 
-# Usage
-checkout(UPI(), 500)
-checkout(CreditCard(), 1200)
+# # Usage
+# checkout(UPI(), 500)
+# checkout(CreditCard(), 1200)
+
+import os
+
+# 1. Current working directory dekhna (abhi kis folder mein ho)
+print(os.getcwd())
+
+# 2. Kisi folder ke andar ki files/folders ki list
+print(os.listdir())
+
+# 3. Naya folder banana
+os.mkdir("notes")              # Single folder (agar pehle se ho to FileExistsError)
+os.makedirs("a/b/c", exist_ok=True)  # Nested folders (error nahi dega agar exist kare)
+
+# 4. Working directory change karna
+os.chdir("notes")
+
+# 5. Folder delete karna
+os.rmdir("notes")              # Sirf KHAALI (empty) folder delete karta hai
