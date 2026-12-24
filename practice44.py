@@ -21,21 +21,35 @@
 # print("3c. Is it a dir?:", os.path.isdir("os_lab"))
 
 
+# import os
+
+# # 4a. Safe path jodna (macOS/Linux par '/' lagata hai)
+# target = os.path.join("os_lab", "demo_folder")
+# os.makedirs(target, exist_ok=True)
+# print("4a. Created:", target)
+
+# # 4b. Folder ka naam badalna (rename)
+# renamed = os.path.join("os_lab", "renamed_folder")
+# if os.path.exists(target) and not os.path.exists(renamed):
+#     os.rename(target, renamed)
+#     print("4b. Renamed to:", renamed)
+
+# # 4c. Empty folder delete karna (os.rmdir)
+# if os.path.exists(renamed):
+#     os.rmdir(renamed)
+#     print("4c. Deleted empty folder:", renamed)
+#     print("    Exists now?:", os.path.exists(renamed))
+
+
 import os
 
-# 4a. Safe path jodna (macOS/Linux par '/' lagata hai)
+# 1. Folder banana (os_lab ke andar)
 target = os.path.join("os_lab", "demo_folder")
 os.makedirs(target, exist_ok=True)
-print("4a. Created:", target)
+print("1. Created:", target)
 
-# 4b. Folder ka naam badalna (rename)
+# 2. Folder ka naam badalna (rename)
 renamed = os.path.join("os_lab", "renamed_folder")
 if os.path.exists(target) and not os.path.exists(renamed):
     os.rename(target, renamed)
-    print("4b. Renamed to:", renamed)
-
-# 4c. Empty folder delete karna (os.rmdir)
-if os.path.exists(renamed):
-    os.rmdir(renamed)
-    print("4c. Deleted empty folder:", renamed)
-    print("    Exists now?:", os.path.exists(renamed))
+    print("2. Renamed to:", renamed)
