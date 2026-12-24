@@ -21,14 +21,25 @@
 # print(c.add(2, 3))        # 5
 # print(c.add(2, 3, 4, 5))  # 14
 
-class Balance:
-    def __init__(self, amount):
-        self.amount = amount
+# class Balance:
+#     def __init__(self, amount):
+#         self.amount = amount
 
-    def __add__(self, other):
-        return Balance(self.amount + other.amount)
+#     def __add__(self, other):
+#         return Balance(self.amount + other.amount)
 
-    def __str__(self):
-        return f"Balance({self.amount})"
+#     def __str__(self):
+#         return f"Balance({self.amount})"
 
-print(Balance(500) + Balance(250))  # Balance(750)
+# print(Balance(500) + Balance(250))  # Balance(750)
+
+from abc import ABC, abstractmethod
+
+class Pay(ABC):
+    @abstractmethod
+    def send(self): pass
+
+class UPI(Pay):
+    def send(self): print("Paid")
+
+UPI().send()  # Paid
