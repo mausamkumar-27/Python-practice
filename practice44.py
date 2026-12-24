@@ -41,15 +41,25 @@
 #     print("    Exists now?:", os.path.exists(renamed))
 
 
+# import os
+
+# # 1. Folder banana (os_lab ke andar)
+# target = os.path.join("os_lab", "demo_folder")
+# os.makedirs(target, exist_ok=True)
+# print("1. Created:", target)
+
+# # 2. Folder ka naam badalna (rename)
+# renamed = os.path.join("os_lab", "renamed_folder")
+# if os.path.exists(target) and not os.path.exists(renamed):
+#     os.rename(target, renamed)
+#     print("2. Renamed to:", renamed)
+
 import os
 
-# 1. Folder banana (os_lab ke andar)
-target = os.path.join("os_lab", "demo_folder")
-os.makedirs(target, exist_ok=True)
-print("1. Created:", target)
+folder = os.path.join("os_lab", "renamed_folder")
 
-# 2. Folder ka naam badalna (rename)
-renamed = os.path.join("os_lab", "renamed_folder")
-if os.path.exists(target) and not os.path.exists(renamed):
-    os.rename(target, renamed)
-    print("2. Renamed to:", renamed)
+if os.path.exists(folder):
+    os.rmdir(folder)
+    print("Deleted:", folder)
+
+print("Exists after rmdir?:", os.path.exists(folder))
