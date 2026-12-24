@@ -27,20 +27,20 @@
 #     print("x mode blocked: notes_demo.txt pehle se exist karta hai!")
 
 # 4a. writelines() — list of strings ek saath likhna (newline khud dena padta hai)
-fruits = ["Line 1: Apple\n", "Line 2: Banana\n", "Line 3: Cherry\n"]
-with open("fruits_demo.txt", "w", encoding="utf-8") as f:
-    f.writelines(fruits)
+# fruits = ["Line 1: Apple\n", "Line 2: Banana\n", "Line 3: Cherry\n"]
+# with open("fruits_demo.txt", "w", encoding="utf-8") as f:
+#     f.writelines(fruits)
 
-# 4b. Large-file safe pattern: while True + readline()
-print("4b. Reading fruits_demo.txt line-by-line:")
-with open("fruits_demo.txt", "r", encoding="utf-8") as f:
-    while True:
-        line = f.readline()
-        if not line:   # EOF par "" aata hai
-            break
-        print("   ", line, end="")
+# # 4b. Large-file safe pattern: while True + readline()
+# print("4b. Reading fruits_demo.txt line-by-line:")
+# with open("fruits_demo.txt", "r", encoding="utf-8") as f:
+#     while True:
+#         line = f.readline()
+#         if not line:   # EOF par "" aata hai
+#             break
+#         print("   ", line, end="")
 
-# 4c. Quick verification of cursor at EOF
-with open("fruits_demo.txt", "r", encoding="utf-8") as f:
-    f.read()
-    print("\n4c. Second read() at EOF:", repr(f.read()))
+# # 4c. Quick verification of cursor at EOF
+# with open("fruits_demo.txt", "r", encoding="utf-8") as f:
+#     f.read()
+#     print("\n4c. Second read() at EOF:", repr(f.read()))
