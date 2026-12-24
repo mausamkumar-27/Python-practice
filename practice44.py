@@ -95,23 +95,24 @@
 # except Exception as e:
 #     print("Unexpected:", e)
 
-def read_num(raw):
-    try:
-        num = int(raw)
-        print("1. Inside try (valid)")
-        return num
-    except ValueError:
-        print("1. Inside except (invalid)")
-        return -1
-    finally:
-        print("2. Inside finally (always runs before exit)")
+# def read_num(raw):
+#     try:
+#         num = int(raw)
+#         print("1. Inside try (valid)")
+#         return num
+#     except ValueError:
+#         print("1. Inside except (invalid)")
+#         return -1
+#     finally:
+#         print("2. Inside finally (always runs before exit)")
 
-# Test 1: Valid input
-res1 = read_num("42")
-print("Result 1:", res1)
+# # Test 1: Valid input
+# res1 = read_num("42")
+# print("Result 1:", res1)
 
-print("-" * 25)
+# print("-" * 25)
 
-# Test 2: Invalid input
-res2 = read_num("abc")
-print("Result 2:", res2)
+# # Test 2: Invalid input
+# res2 = read_num("abc")
+# print("Result 2:", res2)
+
