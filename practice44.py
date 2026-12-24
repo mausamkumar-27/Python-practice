@@ -54,12 +54,32 @@
 #     os.rename(target, renamed)
 #     print("2. Renamed to:", renamed)
 
+# import os
+
+# folder = os.path.join("os_lab", "renamed_folder")
+
+# if os.path.exists(folder):
+#     os.rmdir(folder)
+#     print("Deleted:", folder)
+
+# print("Exists after rmdir?:", os.path.exists(folder))
+
 import os
 
-folder = os.path.join("os_lab", "renamed_folder")
+# 5a. Ek chhoti test file banana (os_lab/sub1 ke andar)
+sample_file = os.path.join("os_lab", "sub1", "sample.txt")
+with open(sample_file, "w", encoding="utf-8") as f:
+    f.write("OS lab test line\n")
+print("5a. Created file:", sample_file)
+print("    Size (bytes):", os.path.getsize(sample_file))
 
-if os.path.exists(folder):
-    os.rmdir(folder)
-    print("Deleted:", folder)
+# 5b. Poora directory tree scan karna (os.walk)
+print("5b. Walking os_lab:")
+for root, dirs, files in os.walk("os_lab"):
+    print(f"    root={root} | dirs={dirs} | files={files}")
 
-print("Exists after rmdir?:", os.path.exists(folder))
+# 5c. Sirf file delete karna (os.remove)
+if os.path.exists(sample_file):
+    os.remove(sample_file)
+    print("5c. Removed file:", sample_file)
+    print("    Exists now?:", os.path.exists(sample_file))
