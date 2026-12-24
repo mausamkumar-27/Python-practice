@@ -99,20 +99,27 @@
 # checkout(UPI(), 500)
 # checkout(CreditCard(), 1200)
 
-import os
+# import os
 
-# 1. Current working directory dekhna (abhi kis folder mein ho)
-print(os.getcwd())
+# # 1. Current working directory dekhna (abhi kis folder mein ho)
+# print(os.getcwd())
 
-# 2. Kisi folder ke andar ki files/folders ki list
-print(os.listdir())
+# # 2. Kisi folder ke andar ki files/folders ki list
+# print(os.listdir())
 
-# 3. Naya folder banana
-os.mkdir("notes")              # Single folder (agar pehle se ho to FileExistsError)
-os.makedirs("a/b/c", exist_ok=True)  # Nested folders (error nahi dega agar exist kare)
+# # 3. Naya folder banana
+# os.mkdir("notes")              # Single folder (agar pehle se ho to FileExistsError)
+# os.makedirs("a/b/c", exist_ok=True)  # Nested folders (error nahi dega agar exist kare)
 
-# 4. Working directory change karna
-os.chdir("notes")
+# # 4. Working directory change karna
+# os.chdir("notes")
 
-# 5. Folder delete karna
-os.rmdir("notes")              # Sirf KHAALI (empty) folder delete karta hai
+# # 5. Folder delete karna
+# os.rmdir("notes")              # Sirf KHAALI (empty) folder delete karta hai
+# math_tools.py
+def square(n):
+    return n * n
+
+if __name__ == "__main__":
+    # Sirf direct run par chalega, import karne par nahi
+    print(square(4))
