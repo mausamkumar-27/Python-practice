@@ -10,5 +10,5 @@ class FixedDeposit(Account):
     def interest_rate(self):
         return 7.0
 
-a=()
+a=SavingsAccount()
 print(a.interest_rate())
