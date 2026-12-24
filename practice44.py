@@ -19,3 +19,23 @@
 # os.makedirs("os_lab/sub1/sub2", exist_ok=True)
 # print("3b. os_lab/sub1/sub2 exists:", os.path.exists("os_lab/sub1/sub2"))
 # print("3c. Is it a dir?:", os.path.isdir("os_lab"))
+
+
+import os
+
+# 4a. Safe path jodna (macOS/Linux par '/' lagata hai)
+target = os.path.join("os_lab", "demo_folder")
+os.makedirs(target, exist_ok=True)
+print("4a. Created:", target)
+
+# 4b. Folder ka naam badalna (rename)
+renamed = os.path.join("os_lab", "renamed_folder")
+if os.path.exists(target) and not os.path.exists(renamed):
+    os.rename(target, renamed)
+    print("4b. Renamed to:", renamed)
+
+# 4c. Empty folder delete karna (os.rmdir)
+if os.path.exists(renamed):
+    os.rmdir(renamed)
+    print("4c. Deleted empty folder:", renamed)
+    print("    Exists now?:", os.path.exists(renamed))
