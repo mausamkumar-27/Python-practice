@@ -14,3 +14,7 @@
 # p1.show_details()
 # p1.show_language()
 
+# practice42.py
+import practice43
+
+print("Imported square(5):", practice43.square(5))
