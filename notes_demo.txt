@@ -4,3 +4,4 @@ Line 2: Write mode
 
 
 
+Line 3: Appended safely
