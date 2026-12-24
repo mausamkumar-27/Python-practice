@@ -64,22 +64,33 @@
 
 # print("Exists after rmdir?:", os.path.exists(folder))
 
-import os
+# import os
 
-# 5a. Ek chhoti test file banana (os_lab/sub1 ke andar)
-sample_file = os.path.join("os_lab", "sub1", "sample.txt")
-with open(sample_file, "w", encoding="utf-8") as f:
-    f.write("OS lab test line\n")
-print("5a. Created file:", sample_file)
-print("    Size (bytes):", os.path.getsize(sample_file))
+# # 5a. Ek chhoti test file banana (os_lab/sub1 ke andar)
+# sample_file = os.path.join("os_lab", "sub1", "sample.txt")
+# with open(sample_file, "w", encoding="utf-8") as f:
+#     f.write("OS lab test line\n")
+# print("5a. Created file:", sample_file)
+# print("    Size (bytes):", os.path.getsize(sample_file))
 
-# 5b. Poora directory tree scan karna (os.walk)
-print("5b. Walking os_lab:")
-for root, dirs, files in os.walk("os_lab"):
-    print(f"    root={root} | dirs={dirs} | files={files}")
+# # 5b. Poora directory tree scan karna (os.walk)
+# print("5b. Walking os_lab:")
+# for root, dirs, files in os.walk("os_lab"):
+#     print(f"    root={root} | dirs={dirs} | files={files}")
 
-# 5c. Sirf file delete karna (os.remove)
-if os.path.exists(sample_file):
-    os.remove(sample_file)
-    print("5c. Removed file:", sample_file)
-    print("    Exists now?:", os.path.exists(sample_file))
+# # 5c. Sirf file delete karna (os.remove)
+# if os.path.exists(sample_file):
+#     os.remove(sample_file)
+#     print("5c. Removed file:", sample_file)
+#     print("    Exists now?:", os.path.exists(sample_file))
+
+try:
+    num = int(input("Enter index: "))
+    arr = [6, 3]
+    print(arr[num])
+except ValueError:
+    print("Not an integer")
+except IndexError:
+    print("Index out of range")
+except Exception as e:
+    print("Unexpected:", e)
